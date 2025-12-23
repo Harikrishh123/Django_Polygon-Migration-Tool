@@ -32,12 +32,6 @@ class AzureBlobManager:
         
         logger.info("Attempting to authenticate...")
         try:
-            # credential = UsernamePasswordCredential(
-            #     tenant_id=tenant_id,
-            #     client_id=client_id,
-            #     username=username,
-            #     password=password
-            # )
             
             credential = ClientSecretCredential(
                 tenant_id=tenant_id,
